@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="a1e5-e343-cebd-f619" name="Plague" revision="3" battleScribeVersion="2.03" authorName="Panner" library="false" gameSystemId="914e-8a95-25ac-174f" gameSystemRevision="11" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="a1e5-e343-cebd-f619" name="Plague" revision="4" battleScribeVersion="2.03" authorName="Panner" library="false" gameSystemId="914e-8a95-25ac-174f" gameSystemRevision="11" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <readme>Mantic and Deadzone and all associated characters, names, places and things are TM and Copyright Mantic Entertainment 2021.
 
 Please consider supporting Mantic by purchasing a subscription to the Companion list builder at https://companion.manticgames.com/deadzone-list-builder/</readme>
@@ -983,6 +983,61 @@ Special Order: Thirst for Blood</characteristic>
       <costs>
         <cost name=" Pts" typeId="69b0-482f-35d5-9309" value="41.0"/>
         <cost name=" VP" typeId="37c4-cdb6-d837-e224" value="4.0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c07e-f8c8-a2df-8c59" name="Stage 2A &apos;Kraaw&apos; (beta)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="5e33-e48b-a7bf-f028" name="Stage 2A &apos;Kraaw&apos;" page="" hidden="false" typeId="69a2-9cae-5bf4-dc2d" typeName="Model">
+          <characteristics>
+            <characteristic name="SP" typeId="60d9-72b8-b674-250f">1-3</characteristic>
+            <characteristic name="RA" typeId="b27f-05a1-d5c3-6c25">6+</characteristic>
+            <characteristic name="FI" typeId="f4e2-8366-8c5f-d74d">4+</characteristic>
+            <characteristic name="SV" typeId="beab-fc63-a14f-0242">4+</characteristic>
+            <characteristic name="AR" typeId="666f-6b0b-f8f0-5954">1</characteristic>
+            <characteristic name="HP" typeId="63bb-c9e5-0126-03bb">3</characteristic>
+            <characteristic name="SZ" typeId="ef53-2622-e772-f4b4">2</characteristic>
+            <characteristic name="Base" typeId="2df5-8371-3046-feef">50mm</characteristic>
+            <characteristic name="Abilities" typeId="df9b-440a-5556-92eb">Aerial Deployment, Jump Pack, Recon 3+, Tactician (1)
+Special Order: Venomous Pack</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="b91e-4977-8ae3-212d" name="Venom Talons" page="" hidden="false" typeId="79ae-b2a0-6216-4a64" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="4fec-80ed-f364-651e">CC</characteristic>
+            <characteristic name="AP" typeId="b83c-4711-2641-5adc">AP1</characteristic>
+            <characteristic name="Keywords" typeId="5f44-a8dd-9156-8d05">Frenzy (1), Toxic (1)</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="9ef3-875a-4f12-749d" name="Acid Spit" page="" hidden="false" typeId="79ae-b2a0-6216-4a64" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="4fec-80ed-f364-651e">R2</characteristic>
+            <characteristic name="AP" typeId="b83c-4711-2641-5adc">-</characteristic>
+            <characteristic name="Keywords" typeId="5f44-a8dd-9156-8d05">Toxic (1)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="6ccb-5123-52dd-dbef" name="Special Order: Venomous Pack" page="" hidden="false">
+          <description></description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="e904-5069-7977-88e0" name="Recon n+" hidden="false" targetId="5640-56e6-bb10-453d" type="rule"/>
+        <infoLink id="6944-79bb-9151-3bc3" name="Tactician (n)" hidden="false" targetId="2249-d210-753f-645c" type="rule"/>
+        <infoLink id="992c-2b84-f352-88b6" name="Frenzy (n)" hidden="false" targetId="a027-b66a-6884-847b" type="rule"/>
+        <infoLink id="93ed-b070-324f-2aaa" name="Toxic (n)" hidden="false" targetId="38f2-a52a-27bf-26d1" type="rule"/>
+        <infoLink id="fde2-65e2-d8cc-d64a" name="Jump Pack" hidden="false" targetId="6932-6558-0a3f-0f92" type="rule"/>
+        <infoLink id="d8f4-3329-5bf0-b66a" name="Aerial Deployment" hidden="false" targetId="8b23-af1b-06d1-069a" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="6ee7-f9e6-20c2-8a93" name="Leader" hidden="false" targetId="93f0-5c07-b9f5-ed97" primary="true"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink id="c4f9-33e5-dbfc-1914" name="Equipment" hidden="false" collective="false" import="true" targetId="7ff8-5aa1-f173-1e4b" type="selectionEntryGroup"/>
+      </entryLinks>
+      <costs>
+        <cost name=" Pts" typeId="69b0-482f-35d5-9309" value="28.0"/>
+        <cost name=" VP" typeId="37c4-cdb6-d837-e224" value="2.0"/>
       </costs>
     </selectionEntry>
   </selectionEntries>
